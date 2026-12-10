@@ -2,9 +2,9 @@ help([[
 loads UFS Model prerequisites for Ursa/Intel
 ]])
 
-prepend_path("MODULEPATH", "/scratch3/NCEPDEV/stmp/Raphael.Dussin/spack-envs/spack-stack/envs/fms-yaml/modules/Core")
-prepend_path("MODULEPATH", "/scratch3/NCEPDEV/stmp/Raphael.Dussin/spack-envs/spack-stack/envs/fms-yaml/modules/intel-oneapi-mpi/2021.17/intel-oneapi-compilers/2025.3.1")
-prepend_path("MODULEPATH", "/scratch3/NCEPDEV/stmp/Raphael.Dussin/spack-envs/spack-stack/envs/fms-yaml/modules/intel-oneapi-compilers/2025.3.1")
+prepend_path("MODULEPATH", "/scratch3/NCEPDEV/marine/Raphael.Dussin/spack-stack/spack-stack-2.2.0/envs/fms2026-yaml/modules/Core")
+prepend_path("MODULEPATH", "/scratch3/NCEPDEV/marine/Raphael.Dussin/spack-stack/spack-stack-2.2.0/envs/fms2026-yaml/modules/intel-oneapi-mpi/2021.17/intel-oneapi-compilers/2025.3.1")
+prepend_path("MODULEPATH", "/scratch3/NCEPDEV/marine/Raphael.Dussin/spack-stack/spack-stack-2.2.0/envs/fms2026-yaml/modules/intel-oneapi-compilers/2025.3.1")
 
 
 stack_oneapi_ver=os.getenv("stack_oneapi_ver") or "2025.3.1"
@@ -13,7 +13,7 @@ load(pathJoin("stack-intel-oneapi-compilers", stack_oneapi_ver))
 stack_impi_ver=os.getenv("stack_impi_ver") or "2021.17"
 load(pathJoin("stack-intel-oneapi-mpi", stack_impi_ver))
 
-cmake_ver=os.getenv("cmake_ver") or "3.31.8"
+cmake_ver=os.getenv("cmake_ver") or "3.31.11"
 load(pathJoin("cmake", cmake_ver))
 
 load("ufs_common")

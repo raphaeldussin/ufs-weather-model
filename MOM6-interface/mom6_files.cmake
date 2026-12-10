@@ -37,6 +37,7 @@ list(APPEND mom6_src_files
   MOM6/src/ALE/Recon1d_PPM_H4_2018.F90
   MOM6/src/ALE/Recon1d_PPM_H4_2019.F90
   MOM6/src/ALE/Recon1d_PPM_hybgen.F90
+  MOM6/src/ALE/Recon1d_PLM_WLS.F90
   MOM6/src/ALE/Recon1d_type.F90
 
   MOM6/src/core/MOM.F90
@@ -161,6 +162,7 @@ list(APPEND mom6_src_files
   MOM6/src/framework/testing/MOM_file_parser_tests.F90
   MOM6/src/framework/MOM_murmur_hash.F90
   MOM6/src/framework/numerical_testing_type.F90
+  MOM6/src/framework/MOM_diag_buffers.F90
 
   MOM6/src/ice_shelf/MOM_ice_shelf.F90
   MOM6/src/ice_shelf/MOM_ice_shelf_diag_mediator.F90
@@ -191,6 +193,7 @@ list(APPEND mom6_src_files
   MOM6/src/parameterizations/lateral/MOM_Zanna_Bolton.F90
   MOM6/src/parameterizations/lateral/MOM_self_attr_load.F90
   MOM6/src/parameterizations/lateral/MOM_streaming_filter.F90
+  MOM6/src/parameterizations/lateral/MOM_meso_sfn_ANN.F90
 
   MOM6/src/parameterizations/vertical/MOM_ALE_sponge.F90
   MOM6/src/parameterizations/vertical/MOM_CVMix_KPP.F90
@@ -339,6 +342,7 @@ list(APPEND mom6_nuopc_src_files
   MOM6/config_src/drivers/nuopc_cap/mom_cap_profiling.F90
   MOM6/config_src/drivers/nuopc_cap/mom_inline_mod.F90
   MOM6/config_src/drivers/nuopc_cap/mom_cap_outputlog.F90
+  MOM6/config_src/drivers/nuopc_cap/mom_outputlog_methods.F90
   MOM6/config_src/drivers/unit_tests/test_MOM_ANN.F90
   MOM6/config_src/drivers/unit_tests/test_MOM_file_parser.F90
   MOM6/config_src/drivers/unit_tests/test_MOM_mixedlayer_restrat.F90
