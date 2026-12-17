@@ -35,6 +35,7 @@ endif()
 list(APPEND _ufs_util_files
   CMEPS/ufs/flux_atmocn_driver_mod.F90
   CMEPS/ufs/flux_atmocn_bulk_mod.F90
+  CMEPS/ufs/flux_atmocn_ly04_mod.F90
   CMEPS/ufs/ufs_kind_mod.F90
   CMEPS/ufs/ufs_flux_mod.F90
   CMEPS/ufs/ufs_const_mod.F90
