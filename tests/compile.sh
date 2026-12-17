@@ -104,7 +104,7 @@ fi
 
 # Check if suites argument is provided or not
 set +ex
-SUITES=$(grep -Po "\-DCCPP_SUITES=\K[^ ]*" <<< "${MAKE_OPT}")
+SUITES=$(sed -nE 's/.*-DCCPP_SUITES=([^ ]*).*/\1/p' <<< "${MAKE_OPT}")
 export SUITES
 set -ex
 
@@ -121,7 +121,7 @@ export CMAKE_FLAGS
 bash -x "${PATHTR}/build.sh"
 
 rsync --remove-source-files "${BUILD_DIR}/ufs_model" "${PATHTR}/tests/${BUILD_NAME}.exe"
-if [[ ${MACHINE_ID} == linux ]]; then
+if [[ ${MACHINE_ID} == linux ]] || [[ ${MACHINE_ID} == macosx ]]; then
   cp "${PATHTR}/modulefiles/ufs_${MACHINE_ID}.${RT_COMPILER}" "${PATHTR}/tests/modules.${BUILD_NAME}"
 else
   cp "${PATHTR}/modulefiles/ufs_${MACHINE_ID}.${RT_COMPILER}.lua" "${PATHTR}/tests/modules.${BUILD_NAME}.lua"
